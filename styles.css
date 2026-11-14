@@ -585,3 +585,9 @@ footer { background: var(--ink); color: rgba(255,248,239,.8); padding: 48px 0 32
 @media (max-width: 420px) { .hero-badge { left: 4px; } }
 .art .project h3 { color: var(--ink); }
 .art .project .info small { color: var(--orange-deep); }
+.events-soon { text-align: center; padding: 48px 24px; border-radius: var(--radius); background: var(--paper); box-shadow: var(--shadow); }
+.events-soon .big { font-family: var(--serif); font-size: clamp(24px, 3vw, 32px); margin: 0 0 10px; }
+.events-soon p { margin: 0 0 22px; color: var(--muted); }
+.events-soon .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.project-video .thumb { aspect-ratio: 4 / 3; background: #000; }
+.project-video video { width: 100%; height: 100%; object-fit: contain; display: block; }
