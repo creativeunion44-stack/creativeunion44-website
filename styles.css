@@ -592,3 +592,4 @@ footer { background: var(--ink); color: rgba(255,248,239,.8); padding: 48px 0 32
 .project-video .thumb { aspect-ratio: 4 / 3; background: #000; }
 .project-video video { width: 100%; height: 100%; object-fit: contain; display: block; }
 .ef-body .note { color: var(--orange-deep); font-size: 14.5px; }
+#events .event-feature + .event-feature { margin-top: 32px; }
