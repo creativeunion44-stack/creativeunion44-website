@@ -526,7 +526,7 @@ footer { background: var(--ink); color: rgba(255,248,239,.8); padding: 48px 0 32
 @media (max-width: 600px) { #education .projects { grid-template-columns: 1fr; } }
 #education .project .thumb { aspect-ratio: 16 / 9; }
 .event-feature { display: grid; grid-template-columns: 380px 1fr; gap: 0; border: 1px solid var(--line-strong); border-radius: 28px; overflow: hidden; background: var(--paper); box-shadow: var(--shadow-hover); }
-.ef-poster { background: #1a0b3a; display: flex; align-items: center; }
+.ef-poster { background: var(--sand); display: flex; align-items: center; }
 .ef-poster img { width: 100%; height: auto; display: block; }
 .ef-body { padding: 32px 36px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .ef-body .event-date { border-radius: 16px; border: 1px solid var(--line-strong); }
@@ -591,3 +591,4 @@ footer { background: var(--ink); color: rgba(255,248,239,.8); padding: 48px 0 32
 .events-soon .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 .project-video .thumb { aspect-ratio: 4 / 3; background: #000; }
 .project-video video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.ef-body .note { color: var(--orange-deep); font-size: 14.5px; }
