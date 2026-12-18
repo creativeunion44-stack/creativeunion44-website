@@ -594,3 +594,36 @@ footer { background: var(--ink); color: rgba(255,248,239,.8); padding: 48px 0 32
 .ef-body .note { color: var(--orange-deep); font-size: 14.5px; }
 #events .event-feature + .event-feature { margin-top: 32px; }
 #education .project-video .thumb, .project-video .thumb { aspect-ratio: 3 / 4; }
+
+
+/* Project cards: show the whole poster/photo, blurred copy fills the sides */
+.projects .project .thumb { aspect-ratio: 3 / 4 !important; position: relative; overflow: hidden; }
+.projects .thumb-img { background: var(--ink); }
+.projects .thumb-img::before { content: ""; position: absolute; inset: -30px; background: var(--bg) center / cover no-repeat; filter: blur(22px) brightness(.8) saturate(1.1); }
+.projects .thumb-img img, .projects .thumb-img video { position: relative; width: 100%; height: 100%; object-fit: contain !important; object-position: center !important; }
+.projects .thumb-img:hover img { transform: none; }
+
+
+/* Show every photo/poster whole; a blurred copy fills empty space */
+.fit, .fit-fig { position: relative; overflow: hidden; display: block; background: var(--ink); }
+.fit::before, .fit-fig::before { content: ""; position: absolute; inset: -30px; background: var(--bg) center / cover no-repeat; filter: blur(22px) brightness(.8) saturate(1.1); z-index: 0; }
+.fit > img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain !important; display: block; border: 0 !important; border-radius: 0 !important; margin: 0 !important; }
+
+/* gallery */
+.gallery figure.fit-fig { border-radius: 20px; aspect-ratio: 3 / 4; }
+.gallery figure.fit-fig > img, .gallery figure.fit-fig > video { position: relative; z-index: 1; width: 100%; height: 100%; aspect-ratio: auto; object-fit: contain; border: 0; border-radius: 0; background: transparent; }
+.gallery figure.fit-fig figcaption { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; margin: 0; padding: 22px 14px 10px; color: #fff; background: linear-gradient(180deg, transparent, rgba(0,0,0,.65)); }
+
+/* art mosaic: 2x2 grid, whole artworks */
+.art-mosaic { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto; gap: 14px; aspect-ratio: auto; }
+.art-mosaic .fit { aspect-ratio: 3 / 4; border-radius: 18px; grid-row: auto !important; grid-column: auto !important; }
+
+/* artist bios */
+.bio .fit { aspect-ratio: 4 / 3; border-radius: 12px; margin-bottom: 14px; }
+
+/* exhibition posters */
+.exh-posters .fit { aspect-ratio: 3 / 4; border-radius: 14px; }
+/* force media to fill the frame exactly (no overflow) */
+.projects .thumb-img img, .projects .thumb-img video,
+.fit > img, .gallery figure.fit-fig > img, .gallery figure.fit-fig > video { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; }
+.fit, .gallery figure.fit-fig, .projects .thumb-img { position: relative; }
